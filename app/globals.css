@@ -1,24 +1,265 @@
-@import "tailwindcss";
-
-@theme {
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* Sliding Menu Styles */
+.menu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 35%;
+  height: 100%;
+  background-color: #202A39; /* Darker background to match image */
+  color: white;
+  transform: translateX(100%);
+  transition: transform 0.5s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  z-index: 50;
 }
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+.menu.open {
+  transform: translateX(0);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.menu-content {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 9rem; /* Reduced from 11rem to 8rem */
+  height: calc(100% - 150px);
+}
+
+/* To reduce the gap between SOCIAL and MENU sections */
+.menu-column {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin: 0 2rem; /* Reduced from 4rem to 2rem */
+}
+
+/* Reduce spacing after headings */
+.menu-heading {
+  color: #9ca3af;
+  font-size: 1.5rem;
+  margin-bottom: 1rem; /* Reduced from 2rem to 1rem */
+  letter-spacing: 1px;
+}
+
+/* Menu Navigation */
+.menu-nav {
+  padding-left: 0;
+  list-style-type: none;
+}
+
+.menu-nav li {
+  margin-bottom: 2.5rem; /* More space between menu items */
+  display: flex;
+  align-items: center;
+}
+
+.menu-nav a {
+  font-size: 1.75rem;
+  font-weight: 500;
+  color: white;
+  text-decoration: none;
+}
+
+.menu-nav a:hover {
+  color: #4299e1;
+}
+
+/* Circular indicators */
+.indicator {
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 1rem;
+}
+
+.yellow {
+  background-color: #ecc94b;
+}
+
+.blue {
+  background-color: #4299e1;
+}
+
+.teal {
+  background-color: #38b2ac;
+}
+
+.orange {
+  background-color: #ed8936;
+}
+
+.purple {
+  background-color: #9f7aea;
+}
+
+/* Social Links */
+.social-links {
+  display: flex;
+  padding-top: 1rem; /* Add space at the top */
+  font-size: 1.75rem;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.social-links a {
+  margin-bottom: 2.5rem; /* More space between social links */
+  color: white;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
+
+.social-icon {
+  margin-right: 0.75rem;
+  font-size: 1.75rem;
+}
+
+.social-links a:hover {
+  color: #4299e1;
+}
+
+/* Contact Section */
+.contact-section {
+  padding-bottom: 3rem; /* Reduced from 2rem to 1.5rem */
+  padding-left: 2rem;
+  background-color: #202A39 ;
+  border-top: 1px solid #374151;
+  margin: 0 2rem; /* Reduced from 4rem to 2rem to match menu-column */
+}
+.contact-section a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.25rem; /* Reduced from 1.75rem to 1.25rem */
+}
+
+/* Menu Toggle Button */
+.menu-toggle-btn {
+  position: fixed;
+  top: 1.25rem;
+  right: 1.25rem;
+  font-size: 2rem;
+  padding: 0.5rem;
+  background: transparent;
+  border: none;
+  color: black;
+  cursor: pointer;
+  z-index: 60;
+}
+
+.close-icon {
+  color: white;
+  font-size: 2.5rem;
+}
+
+/* Background Blur Overlay when Menu is Open */
+.menu-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(5px);
+  z-index: 40;
+  display: none;
+}
+
+.menu-overlay.open {
+  display: block;
+}
+
+/* Optional: Style sections */
+section {
+  padding: 4rem;
+}
+
+section h1 {
+  font-size: 2.25rem;
+  font-weight: bold;
+}
+
+section h2 {
+  font-size: 1.875rem;
+  font-weight: bold;
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  background-color: #242424;
+  color: #DFDFDF;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Define the animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Animation for menu items */
+@keyframes fadeRight {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Menu items use the side animation */
+.menu .scroll-animate.animate-in {
+  animation: fadeRight 0.5s ease-out forwards;
+  animation-delay: calc(var(--index, 0) * 0.1s);
+}
+
+/* Normal sections use the up animation */
+section.scroll-animate.animate-in {
+  animation: fadeUp 0.5s ease-out forwards;
+}
+
+.animate-in {
+  animation: fadeUp 0.5s ease-out forwards;
+}
+
+.scroll-animate {
+  opacity: 0; /* Initially hidden */
+  transition: opacity 0.5s ease-out; /* Add a smooth transition */
+}
+
+/* Make sure the section becomes visible when in view */
+.scroll-animate.animate-in {
+  opacity: 1;
+}
+
+/* Media Query for Mobile */
+@media (max-width: 768px) {
+  .menu-content {
+    flex-direction: column;
+    align-items: center;
+    padding-top: 3rem;
+  }
+  
+  .menu-column {
+    margin: 0 2rem 2rem 2rem;
+  }
+  
+  .menu {
+    width: 80%; /* Make the menu wider on mobile */
+  }
 }
