@@ -176,16 +176,32 @@
 /* Optional: Style sections */
 section {
   padding: 4rem;
+  margin-bottom: 2rem;
 }
 
 section h1 {
-  font-size: 2.25rem;
+  font-size: 2.5rem;
   font-weight: bold;
+  margin-bottom: 1rem;
 }
 
 section h2 {
-  font-size: 1.875rem;
+  font-size: 2rem;
   font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+section h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+section h4 {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #9ca3af;
+  margin-bottom: 0.75rem;
 }
 
 body {
@@ -247,6 +263,550 @@ section.scroll-animate.animate-in {
   opacity: 1;
 }
 
+/* Split Section Layout - Left and Right */
+.split-section {
+  padding: 6rem 4rem;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.split-container {
+  display: flex;
+  width: 100%;
+  gap: 4rem;
+}
+
+.split-left {
+  flex: 1;
+  padding-right: 2rem;
+}
+
+.split-right {
+  flex: 1;
+}
+
+.stack-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.stack-item {
+  background-color: #2d3748;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+}
+
+/* Vertical Section Layout - Timeline and Projects */
+.vertical-section {
+  padding: 6rem 4rem;
+  min-height: 100vh;
+}
+
+/* Timeline for Experience Section */
+.timeline {
+  position: relative;
+  margin: 4rem 0 0 2rem;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0.5rem;
+  width: 2px;
+  background-color: #374151;
+  transform: translateX(-50%);
+}
+
+.timeline-item {
+  position: relative;
+  padding-left: 2rem;
+  margin-bottom: 4rem;
+}
+
+.timeline-marker {
+  position: absolute;
+  left: 0;
+  top: 0.5rem;
+  transform: translateX(-50%);
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+}
+
+.timeline-content {
+  background-color: #2d3748;
+  padding: 2rem;
+  border-radius: 0.5rem;
+}
+
+/* Projects Cards */
+.projects-container {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  margin-top: 4rem;
+}
+
+.project-card {
+  background-color: #2d3748;
+  padding: 2rem;
+  border-radius: 0.5rem;
+  border-left: 4px solid #9f7aea;
+}
+
+.project-links {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.project-links a {
+  color: #4299e1;
+  text-decoration: none;
+}
+
+.project-links a:hover {
+  text-decoration: underline;
+}
+
+/* Stack Categories Styling */
+.stack-categories {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.stack-category {
+  position: relative;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  background-color: #2a2a2a;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stack-category:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+}
+
+.category-title {
+  display: flex;
+  align-items: center;
+  background-color: #2d3748;
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.category-indicator {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 50%;
+  margin-right: 1rem;
+}
+
+.blue {
+  background-color: #4299e1;
+}
+
+.green {
+  background-color: #48bb78;
+}
+
+.orange {
+  background-color: #ed8936;
+}
+
+.purple {
+  background-color: #9f7aea;
+}
+
+.category-title h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.category-content {
+  padding: 1.5rem;
+}
+
+.stack-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.875rem;
+}
+
+.stack-item {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 0.625rem 1.25rem;
+  border-radius: 2rem;
+  font-weight: 500;
+  font-size: 0.9375rem;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: all 0.2s ease;
+  cursor: default;
+}
+
+/* Different colored borders based on category */
+.stack-category:nth-child(1) .stack-item:hover {
+  background-color: rgba(66, 153, 225, 0.15);
+  border-color: #4299e1;
+}
+
+.stack-category:nth-child(2) .stack-item:hover {
+  background-color: rgba(72, 187, 120, 0.15);
+  border-color: #48bb78;
+}
+
+.stack-category:nth-child(3) .stack-item:hover {
+  background-color: rgba(237, 137, 54, 0.15);
+  border-color: #ed8936;
+}
+
+.stack-category:nth-child(4) .stack-item:hover {
+  background-color: rgba(159, 122, 234, 0.15);
+  border-color: #9f7aea;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+  .category-title {
+    padding: 1rem;
+  }
+  
+  .category-content {
+    padding: 1rem;
+  }
+  
+  .stack-item {
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+  }
+  
+  .stack-items {
+    gap: 0.75rem;
+  }
+}
+
+/* Titles on the left side */
+.stack-categories-titles {
+  display: flex;
+  flex-direction: column;
+  gap: 6rem;  /* This creates space between category titles to match content on right */
+  margin-top: 2rem;
+}
+
+.category-title-left {
+  display: flex;
+  align-items: center;
+  padding: 1rem 0;
+}
+
+.category-title-left h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/* Content on the right side without headers */
+.stack-category-content {
+  margin-bottom: 4rem;
+  background-color: #2a2a2a;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stack-category-content:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Add styling for tech logos */
+.tech-logo {
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+}
+
+/* Update stack item to include logos */
+.stack-item {
+  display: flex;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 0.625rem 1.25rem;
+  border-radius: 2rem;
+  font-weight: 500;
+  font-size: 0.9375rem;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: all 0.2s ease;
+  cursor: default;
+}
+
+/* My Stack Section Styles */
+.tech-categories {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.tech-category {
+  background-color: #202A39;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tech-category:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+}
+
+.category-header {
+  display: flex;
+  align-items: center;
+  padding: 1.25rem 1.5rem;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.category-header h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.category-indicator {
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  margin-right: 1rem;
+}
+
+.tech-items {
+  display: flex;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  padding: 1.5rem;
+}
+
+.tech-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 5rem;
+}
+
+.tech-logo {
+  width: 3rem;
+  height: 3rem;
+  object-fit: contain;
+}
+
+.tech-item span {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .tech-items {
+    justify-content: center;
+  }
+  
+  .tech-item {
+    min-width: 4rem;
+  }
+  
+  .tech-logo {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+}
+
+/* Improved styles for the My Stack section with proper alignment and borders */
+
+/* Container layout adjustments for better alignment */
+#myStack .split-container {
+  align-items: flex-start; /* Align at the top */
+  gap: 4rem; /* Consistent gap between left and right */
+  display: flex;
+  flex-direction: row;
+}
+
+/* Left side with category titles */
+.stack-categories-titles {
+  display: flex;
+  flex-direction: column;
+  gap: 0; /* Remove gap here, control spacing via padding/margin of children */
+  margin-top: 0; /* Remove top margin to align with content boxes */
+  position: sticky; /* Make titles sticky while scrolling */
+  top: 2rem; /* Adjust based on your header height */
+  height: fit-content; /* Ensure it doesn't stretch unnecessarily */
+}
+
+/* Each category title on the left */
+.category-title-left {
+  display: flex;
+  align-items: center;
+  padding: 1.5rem 0; /* Consistent padding to match content box height */
+  margin-bottom: 3rem; /* Match the gap between content boxes on the right */
+}
+
+/* Remove margin from the last title to avoid extra spacing */
+.category-title-left:last-child {
+  margin-bottom: 0;
+}
+
+.category-title-left h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.category-indicator {
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  margin-right: 1rem;
+}
+
+/* Right side with content boxes */
+.stack-categories {
+  display: flex;
+  flex-direction: column;
+  gap: 0; /* Remove gap here, control spacing via margin of children */
+}
+
+/* Style boxes with colored borders */
+.stack-category-content {
+  background-color: #2a2a2a;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-bottom: 3rem; /* Consistent spacing between content boxes */
+  border-left: 4px solid transparent; /* Prepare for category-specific colors */
+}
+
+/* Remove margin from the last content box to avoid extra spacing */
+.stack-category-content:last-child {
+  margin-bottom: 0;
+}
+
+/* Colored borders for each category */
+.frontend-category {
+  border-left-color: #4299e1; /* Blue */
+}
+
+.backend-category {
+  border-left-color: #48bb78; /* Green */
+}
+
+.database-category {
+  border-left-color: #ed8936; /* Orange */
+}
+
+.tools-category {
+  border-left-color: #9f7aea; /* Purple */
+}
+
+.stack-category-content:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+}
+
+.category-content {
+  padding: 1.5rem; /* Consistent padding to match title height */
+}
+
+/* Tech item styling */
+.stack-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.875rem;
+}
+
+.stack-item {
+  display: flex;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 0.625rem 1.25rem;
+  border-radius: 2rem;
+  font-weight: 500;
+  font-size: 0.9375rem;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: all 0.2s ease;
+  cursor: default;
+}
+
+/* Hover effects specific to each category */
+.frontend-category .stack-item:hover {
+  background-color: rgba(66, 153, 225, 0.15);
+  border-color: #4299e1;
+}
+
+.backend-category .stack-item:hover {
+  background-color: rgba(72, 187, 120, 0.15);
+  border-color: #48bb78;
+}
+
+.database-category .stack-item:hover {
+  background-color: rgba(237, 137, 54, 0.15);
+  border-color: #ed8936;
+}
+
+.tools-category .stack-item:hover {
+  background-color: rgba(159, 122, 234, 0.15);
+  border-color: #9f7aea;
+}
+
+/* Logo styling */
+.tech-logo {
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+}
+
+/* Media queries for responsiveness */
+@media (max-width: 768px) {
+  /* On mobile, adjust the layout to stack vertically */
+  #myStack .split-container {
+    flex-direction: column;
+    gap: 2rem; /* Reduce gap for mobile */
+  }
+
+  .stack-categories-titles {
+    position: static; /* Remove sticky positioning on mobile */
+    margin-top: 0; /* Reset margin */
+    gap: 0; /* Remove gap, use margin for spacing */
+  }
+
+  .category-title-left {
+    padding: 1rem 0; /* Reduce padding for mobile */
+    margin-bottom: 1rem; /* Reduce spacing between titles */
+  }
+
+  .stack-category-content {
+    margin-bottom: 2rem; /* Reduce spacing between content boxes */
+  }
+
+  .stack-categories {
+    gap: 0; /* Remove gap, use margin for spacing */
+  }
+}
+
 /* Media Query for Mobile */
 @media (max-width: 768px) {
   .menu-content {
@@ -261,5 +821,27 @@ section.scroll-animate.animate-in {
   
   .menu {
     width: 80%; /* Make the menu wider on mobile */
+  }
+  
+  /* Handle split layout on mobile */
+  .split-container {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  
+  .split-left, .split-right {
+    padding: 0;
+  }
+  
+  .split-section, .vertical-section {
+    padding: 4rem 2rem;
+  }
+  
+  .timeline {
+    margin-left: 1rem;
+  }
+  
+  .timeline-item {
+    padding-left: 1.5rem;
   }
 }

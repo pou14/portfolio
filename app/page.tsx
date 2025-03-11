@@ -111,24 +111,237 @@ export default function Home() {
         </div>
       </div>
 
-      {/* Page Sections */}
-      <section id="home" className="scroll-animate">
-        <h1>Welcome to the Home Page</h1>
+      {/* Page Sections with Split Layout */}
+      
+      {/* Home Section - Split Layout */}
+      <section id="home" className="scroll-animate split-section">
+        <div className="split-container">
+          <div className="split-left">
+            <h1>Poyi Ou</h1>
+            <h3>Frontend Developer</h3>
+          </div>
+          <div className="split-right">
+            <p>Welcome to my portfolio. I'm passionate about creating beautiful, responsive web experiences.</p>
+          </div>
+        </div>
       </section>
 
-      <section id="aboutMe" className="scroll-animate">
-        <h2>About Me</h2>
-        <p>This is the about me section.</p>
+      {/* About Me Section - Split Layout */}
+      <section id="aboutMe" className="scroll-animate split-section">
+        <div className="split-container">
+          <div className="split-left">
+            <h2>About Me</h2>
+            <p>A brief introduction about myself and my journey.</p>
+          </div>
+          <div className="split-right">
+            <p>I am a frontend developer with a passion for creating intuitive and engaging user experiences. I have experience working with React, Next.js, and various other modern web technologies.</p>
+            <p>When I'm not coding, I enjoy [your hobbies/interests].</p>
+          </div>
+        </div>
       </section>
 
-      <section id="experience" className="scroll-animate">
+{/* My Stack Section - Left titles, right content */}
+<section id="myStack" className="scroll-animate split-section">
+  <div className="split-container">
+    <div className="split-left">
+      <h2>My Stack</h2>
+      <p>Technologies and tools I use daily</p>
+      
+      {/* Left side titles */}
+      <div className="stack-categories-titles">
+        <div className="category-title-left">
+          <span className="category-indicator blue"></span>
+          <h3>FRONTEND</h3>
+        </div>
+        
+        <div className="category-title-left">
+          <span className="category-indicator green"></span>
+          <h3>BACKEND</h3>
+        </div>
+        
+        <div className="category-title-left">
+          <span className="category-indicator orange"></span>
+          <h3>DATABASE</h3>
+        </div>
+        
+        <div className="category-title-left">
+          <span className="category-indicator purple"></span>
+          <h3>TOOLS</h3>
+        </div>
+      </div>
+    </div>
+    
+    <div className="split-right">
+      {/* Right side content boxes */}
+      <div className="stack-categories">
+        {/* Frontend category content */}
+        <div className="stack-category-content frontend-category scroll-animate">
+          <div className="category-content">
+            <div className="stack-items">
+              <div className="stack-item">
+                <img src="/logos/react.svg" alt="React" className="tech-logo" />
+                React
+              </div>
+              <div className="stack-item">
+                <img src="/logos/typescript.svg" alt="TypeScript" className="tech-logo" />
+                TypeScript
+              </div>
+              <div className="stack-item">
+                <img src="/logos/nextjs.svg" alt="Next.js" className="tech-logo" />
+                Next.js
+              </div>
+              <div className="stack-item">
+                <img src="/logos/javascript.svg" alt="JavaScript" className="tech-logo" />
+                JavaScript
+              </div>
+              <div className="stack-item">
+                <img src="/logos/css.svg" alt="CSS" className="tech-logo" />
+                CSS
+              </div>
+              <div className="stack-item">
+                <img src="/logos/html.svg" alt="HTML" className="tech-logo" />
+                HTML
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        {/* Backend category content */}
+        <div className="stack-category-content backend-category scroll-animate">
+          <div className="category-content">
+            <div className="stack-items">
+              <div className="stack-item">
+                <img src="/logos/nodejs.svg" alt="Node.js" className="tech-logo" />
+                Node.js
+              </div>
+              <div className="stack-item">
+                <img src="/logos/nestjs.svg" alt="Nest.js" className="tech-logo" />
+                Nest.js
+              </div>
+              <div className="stack-item">
+                <img src="/logos/express.svg" alt="Express" className="tech-logo" />
+                Express
+              </div>
+              <div className="stack-item">
+                <img src="/logos/python.svg" alt="Python" className="tech-logo" />
+                Python
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        {/* Database category content */}
+        <div className="stack-category-content database-category scroll-animate">
+          <div className="category-content">
+            <div className="stack-items">
+              <div className="stack-item">
+                <img src="/logos/mongodb.svg" alt="MongoDB" className="tech-logo" />
+                MongoDB
+              </div>
+              <div className="stack-item">
+                <img src="/logos/postgresql.svg" alt="PostgreSQL" className="tech-logo" />
+                PostgreSQL
+              </div>
+              <div className="stack-item">
+                <img src="/logos/mysql.svg" alt="MySQL" className="tech-logo" />
+                MySQL
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        {/* Tools category content */}
+        <div className="stack-category-content tools-category scroll-animate">
+          <div className="category-content">
+            <div className="stack-items">
+              <div className="stack-item">
+                <img src="/logos/git.svg" alt="Git" className="tech-logo" />
+                Git
+              </div>
+              <div className="stack-item">
+                <img src="/logos/docker.svg" alt="Docker" className="tech-logo" />
+                Docker
+              </div>
+              <div className="stack-item">
+                <img src="/logos/figma.svg" alt="Figma" className="tech-logo" />
+                Figma
+              </div>
+              <div className="stack-item">
+                <img src="/logos/vscode.svg" alt="VS Code" className="tech-logo" />
+                VS Code
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      {/* Experience Section - Vertical Layout */}
+      <section id="experience" className="scroll-animate vertical-section">
         <h2>Experience</h2>
-        <p>This is the experience section.</p>
+        <div className="timeline">
+          <div className="timeline-item scroll-animate">
+            <div className="timeline-marker teal"></div>
+            <div className="timeline-content">
+              <h3>Senior Frontend Developer</h3>
+              <h4>Company Name | 2022 - Present</h4>
+              <p>Led development of responsive web applications using React and Next.js. Implemented modern UI/UX designs and optimized performance.</p>
+            </div>
+          </div>
+          
+          <div className="timeline-item scroll-animate">
+            <div className="timeline-marker teal"></div>
+            <div className="timeline-content">
+              <h3>Frontend Developer</h3>
+              <h4>Previous Company | 2020 - 2022</h4>
+              <p>Developed and maintained client-facing applications. Collaborated with designers to implement responsive interfaces.</p>
+            </div>
+          </div>
+          
+          <div className="timeline-item scroll-animate">
+            <div className="timeline-marker teal"></div>
+            <div className="timeline-content">
+              <h3>Junior Web Developer</h3>
+              <h4>First Company | 2018 - 2020</h4>
+              <p>Assisted in developing web applications and websites. Learned and implemented modern frontend technologies.</p>
+            </div>
+          </div>
+        </div>
       </section>
 
-      <section id="projects" className="scroll-animate">
+      {/* Projects Section - Vertical Layout */}
+      <section id="projects" className="scroll-animate vertical-section">
         <h2>Projects</h2>
-        <p>This is the projects section.</p>
+        <div className="projects-container">
+          <div className="project-card scroll-animate">
+            <h3>Project Name 1</h3>
+            <p>A brief description of the project, technologies used, and your role in the development.</p>
+            <div className="project-links">
+              <a href="#" target="_blank" rel="noopener noreferrer">View Demo</a>
+              <a href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </div>
+          
+          <div className="project-card scroll-animate">
+            <h3>Project Name 2</h3>
+            <p>A brief description of the project, technologies used, and your role in the development.</p>
+            <div className="project-links">
+              <a href="#" target="_blank" rel="noopener noreferrer">View Demo</a>
+              <a href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </div>
+          
+          <div className="project-card scroll-animate">
+            <h3>Project Name 3</h3>
+            <p>A brief description of the project, technologies used, and your role in the development.</p>
+            <div className="project-links">
+              <a href="#" target="_blank" rel="noopener noreferrer">View Demo</a>
+              <a href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </div>
+        </div>
       </section>
     </div>
   );
