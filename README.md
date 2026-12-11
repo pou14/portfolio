@@ -29,3 +29,13 @@ Update GPA values in `app/data.ts`. Page content lives in `app/components/Overvi
 ## Deployment
 
 Deploy as a Next.js application using `npm run build` and `npm start`, or connect the repository to a Next.js hosting provider such as Vercel. The security headers in `next.config.ts` require a Next.js server or a compatible deployment adapter. Set an absolute public site URL as `metadataBase` in `app/layout.tsx` once the production domain is known so social preview images resolve correctly. Review public links and biographical details before publishing. Keep transcripts, résumés, and private reference documents out of the repository and deployment.
+
+### GitHub Pages
+
+In the repository Settings → Pages, select GitHub Actions as the source. The Pages workflow builds and deploys the static export from main. It uses the Pages configuration to resolve the site URL and repository base path. A local preview of the static build can be generated with:
+
+```sh
+GITHUB_PAGES=true NEXT_PUBLIC_BASE_PATH=/portfolio NEXT_PUBLIC_SITE_URL=https://pou14.github.io/portfolio npm run build
+```
+
+The output is in `out/`. Serve the export under the configured base path. Server security headers in the Next.js configuration are not applied to GitHub Pages, which hosts only static files.
