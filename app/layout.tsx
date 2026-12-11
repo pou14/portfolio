@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: "Poyi Ou | Systems, Security & Software",
     description: "Poyi Ou's projects and experience in cybersecurity, computer networking, systems, and software engineering.",
     type: "website",
-    images: [{ url: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/branding/logo.png`, width: 512, height: 512, alt: "Poyi Ou personal logo" }],
+    images: [{ url: process.env.NEXT_PUBLIC_SITE_URL ? `${process.env.NEXT_PUBLIC_SITE_URL.replace(/\/$/, "")}/branding/logo.png` : "/branding/logo.png", width: 512, height: 512, alt: "Poyi Ou personal logo" }],
   },
 };
 
