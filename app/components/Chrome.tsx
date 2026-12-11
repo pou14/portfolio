@@ -3,7 +3,7 @@ import Image from "next/image";
 export function Header() { return (<header className="header">
     <a className="brand" data-home="" href="#home">
     <span className="mark">
-    <Image src="/branding/logo.png" alt="" width={44} height={44} unoptimized />
+    <Image src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/branding/logo.png`} alt="" width={44} height={44} unoptimized />
     </span>
     <span>{"Poyi Ou"}
     </span>
