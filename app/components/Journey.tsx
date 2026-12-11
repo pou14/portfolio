@@ -17,12 +17,12 @@ export default function Journey() {
     <article className="entry" data-journey-target="graduate" tabIndex={-1}>
     <div className="date">{"GRADUATE · EXPECTED MAY 2027"}
     </div>
-    <div className="journey-organization"><Image className="organization-logo tamu-logo" src="/organizations/tamu.png" alt="" width={64} height={64} /><div className="journey-organization-copy"><h3>{"Fast Track Master of Computer Science"}</h3><p>{`Texas A&M University · Graduate GPA: ${academicRecord.graduateGpa} / 4.00`}</p></div></div>
+    <div className="journey-organization"><Image className="organization-logo tamu-logo" src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/organizations/tamu.png`} alt="" width={64} height={64} /><div className="journey-organization-copy"><h3>{"Fast Track Master of Computer Science"}</h3><p>{`Texas A&M University · Graduate GPA: ${academicRecord.graduateGpa} / 4.00`}</p></div></div>
     </article>
     <article className="entry" data-journey-target="undergraduate" tabIndex={-1}>
     <div className="date">{"UNDERGRADUATE · MAY 2026"}
     </div>
-    <div className="journey-organization"><Image className="organization-logo tamu-logo" src="/organizations/tamu.png" alt="" width={64} height={64} /><div className="journey-organization-copy"><h3>{"B.S. in Computer Science"}</h3><p>{`Texas A&M University · Cybersecurity minor · Summa Cum Laude · GPA: ${academicRecord.undergraduateGpa} / 4.00`}</p></div></div>
+    <div className="journey-organization"><Image className="organization-logo tamu-logo" src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/organizations/tamu.png`} alt="" width={64} height={64} /><div className="journey-organization-copy"><h3>{"B.S. in Computer Science"}</h3><p>{`Texas A&M University · Cybersecurity minor · Summa Cum Laude · GPA: ${academicRecord.undergraduateGpa} / 4.00`}</p></div></div>
     </article>
     </div>
     <div className="section-title" data-journey-section="experience">
@@ -33,7 +33,7 @@ export default function Journey() {
     <article className="entry">
     <div className="date">{"MAY TO AUG 2026"}
     </div>
-    <div className="journey-organization"><Image className="organization-logo workday-logo" src="/organizations/workday.svg" alt="" width={64} height={64} unoptimized /><div className="journey-organization-copy"><h3>{"Cybersecurity Engineer Intern"}</h3><p>{"Workday · Pleasanton, CA"}</p></div></div>
+    <div className="journey-organization"><Image className="organization-logo workday-logo" src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/organizations/workday.svg`} alt="" width={64} height={64} unoptimized /><div className="journey-organization-copy"><h3>{"Cybersecurity Engineer Intern"}</h3><p>{"Workday · Pleasanton, CA"}</p></div></div>
     <div aria-label="Workday internship results" className="work-metrics">
     <div>
     <strong>{"~80%"}
@@ -70,7 +70,7 @@ export default function Journey() {
     <article className="entry">
     <div className="date">{"MAY TO AUG 2024"}
     </div>
-    <div className="journey-organization"><Image className="organization-logo formosa-logo" src="/organizations/formosa.png" alt="" width={64} height={64} /><div className="journey-organization-copy"><h3>{"System Software Security / Data Processing Intern"}</h3><p>{"Formosa Plastics Corporation · Point Comfort, TX"}</p></div></div>
+    <div className="journey-organization"><Image className="organization-logo formosa-logo" src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/organizations/formosa.png`} alt="" width={64} height={64} /><div className="journey-organization-copy"><h3>{"System Software Security / Data Processing Intern"}</h3><p>{"Formosa Plastics Corporation · Point Comfort, TX"}</p></div></div>
     <ul className="achievements">
     <li>{"Improved server infrastructure and firewall security for incident prevention, monitoring, and resilience."}
     </li>
@@ -83,7 +83,7 @@ export default function Journey() {
     <article className="entry">
     <div className="date">{"FALL 2022 TO PRESENT"}
     </div>
-    <div className="journey-organization"><Image className="organization-logo tsa-logo" src="/organizations/tsa-shield.png" alt="" width={64} height={64} /><div className="journey-organization-copy"><h3>{"Tech & Event Coordinator"}</h3><p>{"Taiwanese Student Association · Texas A&M University"}</p></div></div>
+    <div className="journey-organization"><Image className="organization-logo tsa-logo" src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/organizations/tsa-shield.png`} alt="" width={64} height={64} /><div className="journey-organization-copy"><h3>{"Tech & Event Coordinator"}</h3><p>{"Taiwanese Student Association · Texas A&M University"}</p></div></div>
     <ul className="achievements">
     <li>{"Deployed and maintained the association website using HTML5 and JavaScript, including event information, access controls, and secure database management."}
     </li>
