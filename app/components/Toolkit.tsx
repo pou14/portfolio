@@ -9,7 +9,7 @@ export default function Toolkit() {
     <h2>{"Technical toolkit"}<span className="accent">{"."}
     </span>
     </h2>
-    <p>{"Tools I use to understand systems, build software, and investigate security."}
+    <p>{"Languages, tools, and technologies I use in cybersecurity and software development."}
     </p>
     </div>
     <div className="toolkit-summary">

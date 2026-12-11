@@ -72,6 +72,7 @@ export default function Work() {
     <span>{"PostgreSQL"}
     </span>
     </div>
+    <a href="https://gamebox-frontend.onrender.com/" rel="noopener noreferrer" target="_blank">{"Live site ↗"}</a>
     <details>
     <summary>{"Project notes"}
     </summary>

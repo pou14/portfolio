@@ -55,7 +55,7 @@ export default function Journey() {
     </div>
     </div>
     <ul className="achievements">
-    <li>{"Architected a Model Context Protocol (MCP) server for an AI security hub, integrating four or more platforms, including OneTrust, RiskRecon, Proofpoint, and Valimail, to provide risk profiles through natural language queries."}
+    <li>{"Developed a Model Context Protocol (MCP) server for an AI security hub, integrating 4+ enterprise security platforms, including OneTrust, RiskRecon, Proofpoint, and Valimail, to provide risk profiles through natural language queries."}
     </li>
     <li>{"Built concurrent security automation with custom caching, automated setup, and unit tests, achieving response times under one second and reducing manual dashboard search time by approximately 80%."}
     </li>
@@ -156,7 +156,7 @@ export default function Journey() {
     <article className="tile" data-journey-target="certification" tabIndex={-1}>
     <h3 className="journey-entry-title"><FaCertificate aria-hidden="true" focusable="false" />{"CompTIA Security+"}
     </h3>
-    <p>{"CompTIA Security+ certification (SY0-701), covering security concepts, threats, architecture, operations, and risk management."}
+    <p>{"CompTIA Security+ certified (SY0-701)."}
     </p>
     </article>
     <article className="tile" data-journey-target="showcase" tabIndex={-1}>

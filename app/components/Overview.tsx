@@ -12,9 +12,9 @@ export default function Overview() {
     <em>{"Poyi Ou."}
     </em>
     </h1>
-    <p className="lede">{"I enjoy understanding how systems work and building tools to make them more secure. My work spans cybersecurity, networks, and software engineering."}
+    <p className="lede">{"I enjoy understanding how systems work and building tools to make them more secure. My interests include cybersecurity, computer networking, and software engineering."}
     </p>
-    <p>{"I am a Master of Computer Science student at Texas A&M University and a former Cybersecurity Engineer Intern at Workday. I hold CompTIA Security+."}
+    <p>{"I am a Master of Computer Science student at Texas A&M University and a former Cybersecurity Engineer Intern at Workday. I am certified in CompTIA Security+."}
     </p>
     <div className="hero-links">
     <button className="primary" data-go="projects">{"Explore my work ↗"}
@@ -134,7 +134,7 @@ export default function Overview() {
     </span>
     <h3>{"AttackLabs"}
     </h3>
-    <p>{"An ARM64 capture the flag platform for learning binary exploitation."}
+    <p>{"An ARM64 capture the flag platform for learning binary exploitation, awarded first place at the Engineering Project Showcase."}
     </p>
     <button data-project="AttackLabs">{"Explore project ↗"}
     </button>
