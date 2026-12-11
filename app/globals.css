@@ -215,3 +215,7 @@ html:not(.portfolio-initialized):not([data-initial-section="home"]) .nav [data-t
 html:not(.portfolio-initialized)[data-initial-section="projects"] .nav [data-tab="projects"],
 html:not(.portfolio-initialized)[data-initial-section="resume"] .nav [data-tab="resume"],
 html:not(.portfolio-initialized)[data-initial-section="skills"] .nav [data-tab="skills"] { color: var(--ink); border-bottom-color: var(--accent); border-radius: 0; }
+
+@media (max-width: 700px) {
+  .terminal .output { height: 350px; }
+}
