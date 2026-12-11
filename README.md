@@ -1,36 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Poyi Ou portfolio
 
-## Getting Started
+A personal portfolio for projects, education, experience, and technical skills. The interactive terminal is a client-side simulation; it does not execute shell commands. Contact links open email and social profiles directly.
 
-First, run the development server:
+## Stack and setup
 
-```bash
+Next.js, React, TypeScript, and CSS. Install Node.js 20.9 or newer and then run:
+
+```sh
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000. To check TypeScript and make a production build:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```sh
+npx tsc --noEmit
+npm run lint
+npm run build
+npm start
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Learn More
 
-To learn more about Next.js, take a look at the following resources:
+## Updating content
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Update GPA values in `app/data.ts`. Page content lives in `app/components/Overview.tsx`, `Work.tsx`, `Journey.tsx`, and `Toolkit.tsx`. The terminal's virtual files and commands are in `app/interactions.js`; update those when related biographical details change. Styling is in `app/globals.css`. The original logo is in `public/branding/logo-source.png` and the web version and app icons were derived from it.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Deployment
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Deploy as a Next.js application using `npm run build` and `npm start`, or connect the repository to a Next.js hosting provider such as Vercel. The security headers in `next.config.ts` require a Next.js server or a compatible deployment adapter. Set an absolute public site URL as `metadataBase` in `app/layout.tsx` once the production domain is known so social preview images resolve correctly. Review public links and biographical details before publishing. Keep transcripts, résumés, and private reference documents out of the repository and deployment.
