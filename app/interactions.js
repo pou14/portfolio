@@ -40,10 +40,10 @@ listen($('#project-search'), 'input', filterProjects);
 function openProject(name) { filter = 'all'; $('#project-search').value = name; filterProjects(); show('projects'); let p = $$('.project').find(x => x.dataset.name.toLowerCase() === name.toLowerCase()); if (p)
     p.querySelector('details').open = true; }
 $$('[data-project]').forEach(b => listen(b, 'click', () => openProject(b.dataset.project)));
-const files = { 'about.txt': 'Poyi Ou, a graduate computer science student at Texas A&M.\nFocus: cybersecurity, systems, networking and software engineering.', 'education.txt': `Texas A&M University\nM.C.S.  | Graduate GPA: ${academicRecord.graduateGpa}\nB.S.    | Undergraduate GPA: ${academicRecord.undergraduateGpa}\nCybersecurity minor · Summa Cum Laude\nExpected M.C.S. graduation: May 2027\nRecord date: Dec 10, 2026 · Fall grades pending.`, 'interests.txt': 'Understanding systems, securing software, network protocols and reverse engineering. Also: information retrieval and game recommendation systems.', 'contact.txt': 'Email: poyiou814@gmail.com\nGitHub: github.com/pou14\nLinkedIn: linkedin.com/in/pou14/\nUse open home for clickable links.' };
-files['experience.txt'] = 'Workday | Cybersecurity Engineer Intern | May to Aug 2026\n~80% less manual dashboard search time\n~70% faster vendor reviews\n50,000+ assets analyzed\nFormosa Plastics | Security/Data Processing Intern | May to Aug 2024\nTSA | Tech & Event Coordinator | Fall 2022 to present';
+const files = { 'about.txt': 'I am Poyi Ou, a Master of Computer Science student at Texas A&M University.\nMy work spans cybersecurity, networks, and software engineering.', 'education.txt': `Texas A&M University\nMaster of Computer Science | Graduate GPA: ${academicRecord.graduateGpa}\nB.S. in Computer Science   | Undergraduate GPA: ${academicRecord.undergraduateGpa}\nCybersecurity minor · Summa Cum Laude\nExpected M.C.S. graduation: May 2027`, 'interests.txt': 'Understanding systems, securing software, network protocols and reverse engineering. Also: information retrieval and game recommendation systems.', 'contact.txt': 'Email: poyiou814@gmail.com\nGitHub: github.com/pou14\nLinkedIn: linkedin.com/in/pou14/\nUse open home for clickable links.' };
+files['experience.txt'] = 'Workday | Cybersecurity Engineer Intern | May to August 2026\nModel Context Protocol (MCP), security automation, risk and compliance\nApproximately 80% less manual dashboard search time\nApproximately 70% faster vendor compliance reviews\nMore than 50,000 assets analyzed\nFormosa Plastics | System Software Security / Data Processing Intern | May to August 2024\nTaiwanese Student Association | Tech & Event Coordinator | Fall 2022 to present';
 files['awards.txt'] = 'Summa Cum Laude · May 2026\n1st place, Engineering Project Showcase · AttackLabs\nNobleReach Award · AttackLabs\nCompTIA Security+ (SY0-701)';
-files['coursework.txt'] = 'Completed: Software Security, Computer & Network Security, Software Reverse Engineering, Embedded Systems Security, Cryptography, Cybersecurity Risk.\nFall 2026: Applied Networks, Information Retrieval, Cybersecurity Data Analytics (grades pending as of Dec 10).';
+files['coursework.txt'] = 'Cybersecurity & systems: Software Security, Computer & Network Security, Software Reverse Engineering, Security of Embedded Systems, Communications & Cryptography, Cybersecurity Risk, Cybersecurity Law & Policy, Distributed Processing Systems.\nAI & algorithms: Machine Learning, Artificial Intelligence, Analysis of Algorithms, Parallel Computing, Database Systems.\nFall 2026: Applied Network & Distributed Processing, Information Storage & Retrieval, Data Analytics for Cybersecurity.';
 const commands = ['experience', 'awards', 'coursework', 'cat experience.txt', 'cat awards.txt', 'cat coursework.txt', 'help', 'whoami', 'pwd', 'ls', 'ls projects', 'cat about.txt', 'cat education.txt', 'cat interests.txt', 'cat contact.txt', 'education', 'gpa', 'projects', 'skills', 'resume', 'contact', 'open projects', 'open resume', 'open skills', 'open contact', 'open about', 'open home', 'clear'];
 function add(cmd, response) {
     const command = document.createElement('div');
@@ -78,7 +78,7 @@ function add(cmd, response) {
     out.append(command, result);
     out.scrollTop = out.scrollHeight;
 }
-function reset() { out.replaceChildren(); add('whoami', 'Poyi Ou | Computer Science / Cybersecurity'); add('cat education.txt', `Texas A&M University\nGraduate GPA ${academicRecord.graduateGpa}  ·  Undergraduate GPA ${academicRecord.undergraduateGpa}`); add('cat experience.txt', 'Workday | Cybersecurity Engineer Intern\nEnterprise AI security · Automation · Risk & compliance'); out.scrollTop = 0; }
+function reset() { out.replaceChildren(); add('whoami', 'Poyi Ou | Computer Science / Cybersecurity'); add('cat education.txt', `Texas A&M University\nGraduate GPA ${academicRecord.graduateGpa}  ·  Undergraduate GPA ${academicRecord.undergraduateGpa}`); add('cat experience.txt', 'Workday | Cybersecurity Engineer Intern\nModel Context Protocol (MCP) · Security automation · Risk and compliance'); out.scrollTop = 0; }
 function run(raw) { raw = raw.trim(); if (!raw)
     return; historyList.push(raw); historyIndex = historyList.length; const cmd = raw.toLowerCase(); input.value = ''; let reply = ''; if (cmd === 'clear') {
     out.replaceChildren();
@@ -100,7 +100,7 @@ else if (cmd.startsWith('ls ') && cmd !== 'ls projects') {
 else if (cmd === 'ls projects' || cmd === 'projects')
     reply = $$('.project').map(p => p.dataset.name).join('\n') + '\nUse open PROJECT or open projects.';
 else if (cmd === 'skills')
-    reply = 'C/C++, Python, Java, TypeScript, SQL\nSecurity: Ghidra, GDB, Wireshark, Burp Suite\nSystems: Linux, TCP/IP, Winsock\nUse open skills for the complete toolkit.';
+    reply = 'C/C++, Python, Java, TypeScript, SQL\nSecurity: Ghidra, GDB, Wireshark, Burp Suite\nEnterprise: Model Context Protocol (MCP), security automation\nSystems: Linux, TCP/IP, Winsock\nUse open skills for the complete toolkit.';
 else if (['experience', 'awards', 'coursework'].includes(cmd))
     reply = files[cmd + '.txt'];
 else if (cmd === 'contact')

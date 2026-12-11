@@ -12,9 +12,9 @@ export default function Overview() {
     <em>{"Poyi Ou."}
     </em>
     </h1>
-    <p className="lede">{"I build tools that help people understand, automate, and secure complex systems, from enterprise AI security to network protocols and secure software."}
+    <p className="lede">{"I enjoy understanding how systems work and building tools to make them more secure. My work spans cybersecurity, networks, and software engineering."}
     </p>
-    <p>{"Master of Computer Science candidate · Former Cybersecurity Engineer Intern at Workday · CompTIA Security+."}
+    <p>{"I am a Master of Computer Science student at Texas A&M University and a former Cybersecurity Engineer Intern at Workday. I hold CompTIA Security+."}
     </p>
     <div className="hero-links">
     <button className="primary" data-go="projects">{"Explore my work ↗"}
@@ -134,7 +134,7 @@ export default function Overview() {
     </span>
     <h3>{"AttackLabs"}
     </h3>
-    <p>{"ARM64 CTF learning platform and engineering showcase winner."}
+    <p>{"An ARM64 capture the flag platform for learning binary exploitation."}
     </p>
     <button data-project="AttackLabs">{"Explore project ↗"}
     </button>
@@ -144,7 +144,7 @@ export default function Overview() {
     </span>
     <h3>{"GameBox"}
     </h3>
-    <p>{"Personalized game discovery and hybrid recommendation system."}
+    <p>{"A game discovery platform with personalized recommendations."}
     </p>
     <button data-project="GameBox">{"Explore project ↗"}
     </button>
@@ -152,11 +152,11 @@ export default function Overview() {
     <article className="feature">
     <span className="num">{"03 / NETWORKS"}
     </span>
-    <h3>{"Concurrent traceroute"}
+    <h3>{"Concurrent Traceroute"}
     </h3>
-    <p>{"C++ network path discovery using concurrent probes and adaptive retransmission."}
+    <p>{"A C++ tool for tracing network paths with concurrent probes."}
     </p>
-    <button data-project="Concurrent traceroute">{"Explore project ↗"}
+    <button data-project="Concurrent Traceroute">{"Explore project ↗"}
     </button>
     </article>
     </div>

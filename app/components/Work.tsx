@@ -5,7 +5,7 @@ export default function Work() {
     <section className="panel" hidden id="projects">
     <h2>{"Selected work"}
     </h2>
-    <p>{"Security, networking and software projects. Choose a category to explore."}
+    <p>{"Projects in cybersecurity, networking, and software engineering."}
     </p>
     <div className="searchline">
     <label htmlFor="project-search">{"Find a project"}
@@ -40,7 +40,7 @@ export default function Work() {
     </div>
     <h3>{"AttackLabs"}
     </h3>
-    <p>{"ARM64 CTF learning platform in the browser for memory corruption training."}
+    <p>{"An ARM64 capture the flag platform for learning binary exploitation in the browser."}
     </p>
     <div className="tags">
     <span>{"ARM64"}
@@ -53,7 +53,7 @@ export default function Work() {
     <details>
     <summary>{"Project notes"}
     </summary>
-    <p>{"Developed ARM64 challenges covering buffer overflows, stack canaries, return oriented programming and reverse shells. Built secure challenge environments with authentication and access controls. The project earned first place among more than 15 CS teams and the NobleReach Award."}
+    <p>{"Developed challenges covering buffer overflows, stack canaries, return oriented programming, and reverse shells. Built secure challenge environments and backend infrastructure with authentication and access controls. The project earned first place among more than 15 CS teams and the NobleReach Award."}
     </p>
     </details>
     </article>
@@ -62,7 +62,7 @@ export default function Work() {
     </div>
     <h3>{"GameBox"}
     </h3>
-    <p>{"Game discovery platform with a complete frontend and backend with hybrid personalized recommendations, search, and social features."}
+    <p>{"A game discovery platform with personalized recommendations, search, and social features."}
     </p>
     <div className="tags">
     <span>{"Next.js"}
@@ -75,16 +75,16 @@ export default function Work() {
     <details>
     <summary>{"Project notes"}
     </summary>
-    <p>{"Combines recommendations based on preferences and collaborative filtering between users and between items. Includes BM25 search, discovery of similar games and group recommendations. Built with Next.js, Flask and PostgreSQL."}
+    <p>{"Combines preference scoring with user and item collaborative filtering. Uses BM25 search and supports similar game discovery and group recommendations. Built with Next.js, Flask, and PostgreSQL."}
     </p>
     </details>
     </article>
-    <article className="project" data-category="network" data-name="Concurrent traceroute" data-order="2">
+    <article className="project" data-category="network" data-name="Concurrent Traceroute" data-order="2">
     <div className="category">{"03 / NETWORKING"}
     </div>
-    <h3>{"Concurrent traceroute"}
+    <h3>{"Concurrent Traceroute"}
     </h3>
-    <p>{"Windows network path discovery using concurrent probes, adaptive retransmission, and DNS resolution."}
+    <p>{"A Windows tool for tracing network paths with concurrent probes."}
     </p>
     <div className="tags">
     <span>{"C++"}
@@ -97,16 +97,16 @@ export default function Work() {
     <details>
     <summary>{"Project notes"}
     </summary>
-    <p>{"Implemented concurrent TTL probes, reverse DNS lookups, RTT measurement and adaptive retransmission in C++ on Windows."}
+    <p>{"Implemented TTL probes, reverse DNS lookups, RTT measurement, and adaptive retransmission in C++ using Winsock."}
     </p>
     </details>
     </article>
-    <article className="project" data-category="security" data-name="LuckyCat malware analysis" data-order="3">
+    <article className="project" data-category="security" data-name="LuckyCat Malware Analysis" data-order="3">
     <div className="category">{"04 / SECURITY ANALYSIS"}
     </div>
-    <h3>{"LuckyCat malware analysis"}
+    <h3>{"LuckyCat Malware Analysis"}
     </h3>
-    <p>{"Reverse engineering report investigating command and control behavior and techniques for evading analysis."}
+    <p>{"An analysis of LuckyCat malware, its command and control behavior, and techniques for evading analysis."}
     </p>
     <div className="tags">
     <span>{"Ghidra"}
@@ -117,16 +117,16 @@ export default function Work() {
     <details>
     <summary>{"Project notes"}
     </summary>
-    <p>{"Used Ghidra, Wireshark and ProcMon to investigate command and control traffic, anti-analysis behavior and system reconnaissance. Classified the malware as a remote access Trojan and proposed remediation steps."}
+    <p>{"Used Ghidra, Wireshark, and ProcMon to examine the attack chain, obfuscation, and persistence. Classified the malware as a remote access Trojan and proposed remediation, including indicator extraction, registry cleanup, and network blocking."}
     </p>
     </details>
     </article>
-    <article className="project" data-category="security software" data-name="Bookstore application" data-order="4">
+    <article className="project" data-category="security software" data-name="Bookstore Application" data-order="4">
     <div className="category">{"05 / SECURE SOFTWARE"}
     </div>
-    <h3>{"Bookstore application"}
+    <h3>{"Bookstore Application"}
     </h3>
-    <p>{"Desktop application with REST APIs, access based on user roles, password hashing, and session management."}
+    <p>{"A desktop bookstore application with customer and manager access controls."}
     </p>
     <div className="tags">
     <span>{"Java"}
@@ -139,16 +139,16 @@ export default function Work() {
     <details>
     <summary>{"Project notes"}
     </summary>
-    <p>{"Built a Java and Python REST backend with MySQL, role based access control, password hashing and session management. Added order processing, book management and email notifications, with input validation to help prevent SQL injection."}
+    <p>{"Built a Java and Python REST backend with MySQL, password hashing, and session management. Added order processing, book management, email notifications, and input validation to help prevent SQL injection."}
     </p>
     </details>
     </article>
-    <article className="project" data-category="security" data-name="Cybersecurity risk assessment" data-order="5">
+    <article className="project" data-category="security" data-name="Cybersecurity Risk Assessment" data-order="5">
     <div className="category">{"06 / SECURITY RISK"}
     </div>
-    <h3>{"Cybersecurity risk assessment"}
+    <h3>{"Cybersecurity Risk Assessment"}
     </h3>
-    <p>{"Academic case study applying NIST and FedRAMP concepts to a risk register and recommendations."}
+    <p>{"An academic risk assessment using NIST and FedRAMP frameworks."}
     </p>
     <div className="tags">
     <span>{"NIST 800-53"}
@@ -159,7 +159,7 @@ export default function Work() {
     <details>
     <summary>{"Project notes"}
     </summary>
-    <p>{"Led a team assessment using NIST and FedRAMP frameworks, considering operational, financial, supply chain and compliance impacts. Developed a risk register and presented recommendations."}
+    <p>{"Led a team assessment of operational, financial, supply chain, and compliance impacts. Developed a risk register and presented recommendations."}
     </p>
     </details>
     </article>
@@ -168,7 +168,7 @@ export default function Work() {
     </div>
     <h3>{"Aggie Shell"}
     </h3>
-    <p>{"Unix command interpreter implementing pipes, process control, and job management."}
+    <p>{"A Unix command interpreter for running and managing processes."}
     </p>
     <div className="tags">
     <span>{"C/C++"}
@@ -181,7 +181,7 @@ export default function Work() {
     <details>
     <summary>{"Project notes"}
     </summary>
-    <p>{"Implemented shell features including pipelines, process control and job management."}
+    <p>{"Implemented pipelines, process control, and job management using system calls."}
     </p>
     </details>
     </article>
@@ -190,7 +190,7 @@ export default function Work() {
     </div>
     <h3>{"Travel Assistant LINE Bot"}
     </h3>
-    <p>{"Travel recommendation assistant using Python, retrieval augmented generation, and external APIs."}
+    <p>{"A LINE bot for travel recommendations and itinerary planning."}
     </p>
     <div className="tags">
     <span>{"Python"}
@@ -203,16 +203,16 @@ export default function Work() {
     <details>
     <summary>{"Project notes"}
     </summary>
-    <p>{"Used Python, machine learning and retrieval augmented generation for travel recommendations and itinerary planning. Integrated APIs and datasets with automated CI/CD pipelines."}
+    <p>{"Built the assistant with Python, machine learning, retrieval augmented generation, and external APIs. Integrated datasets and automated CI/CD pipelines."}
     </p>
     </details>
     </article>
-    <article className="project" data-category="software" data-name="Panda Express POS system" data-order="8">
+    <article className="project" data-category="software" data-name="Panda Express POS System" data-order="8">
     <div className="category">{"09 / SOFTWARE"}
     </div>
-    <h3>{"Panda Express POS system"}
+    <h3>{"Panda Express POS System"}
     </h3>
-    <p>{"Academic point of sale application using Java and PostgreSQL."}
+    <p>{"An academic point of sale system with cashier and manager functions."}
     </p>
     <div className="tags">
     <span>{"Java"}
@@ -223,7 +223,7 @@ export default function Work() {
     <details>
     <summary>{"Project notes"}
     </summary>
-    <p>{"Built cashier and manager functions in Java and PostgreSQL for orders, employee management and reporting. Designed online ordering and self service kiosk interfaces using TypeScript."}
+    <p>{"Built order processing, employee management, and reporting with Java and PostgreSQL. Designed online ordering and self service kiosk interfaces using TypeScript."}
     </p>
     </details>
     </article>

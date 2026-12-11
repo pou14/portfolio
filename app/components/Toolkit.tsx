@@ -9,7 +9,7 @@ export default function Toolkit() {
     <h2>{"Technical toolkit"}<span className="accent">{"."}
     </span>
     </h2>
-    <p>{"From understanding systems at a low level to building and securing enterprise software."}
+    <p>{"Tools I use to understand systems, build software, and investigate security."}
     </p>
     </div>
     <div className="toolkit-summary">
@@ -60,7 +60,7 @@ export default function Toolkit() {
     </header>
     <h3>{"Languages"}
     </h3>
-    <p>{"From systems programming at a low level to web applications and automation."}
+    <p>{"Languages for systems programming, web applications, and automation."}
     </p>
     <div className="skill-tags">
     <SkillTag name="C/C++" />
@@ -93,7 +93,7 @@ export default function Toolkit() {
     </header>
     <h3>{"Security"}
     </h3>
-    <p>{"Security testing, reverse engineering, traffic analysis and access controls."}
+    <p>{"Tools and concepts for security testing, reverse engineering, traffic analysis, and access control."}
     </p>
     <div className="skill-tags">
     <SkillTag name="Ghidra" />
@@ -124,7 +124,7 @@ export default function Toolkit() {
     </header>
     <h3>{"Enterprise & AI security"}
     </h3>
-    <p>{"Security automation, risk assessment and enterprise security operations."}
+    <p>{"Tools and concepts for enterprise security, risk assessment, and automation, including Model Context Protocol (MCP)."}
     </p>
     <div className="skill-tags">
     <SkillTag name="MCP" />
@@ -158,7 +158,7 @@ export default function Toolkit() {
     </header>
     <h3>{"Systems & networks"}
     </h3>
-    <p>{"Operating systems, network protocols and development infrastructure."}
+    <p>{"Operating systems, networking protocols, and development infrastructure."}
     </p>
     <div className="skill-tags">
     <SkillTag name="Linux" />
@@ -185,7 +185,7 @@ export default function Toolkit() {
     </header>
     <h3>{"Software development"}
     </h3>
-    <p>{"Frontend and backend frameworks, APIs and persistent data storage."}
+    <p>{"Frameworks, APIs, and databases for building applications."}
     </p>
     <div className="skill-tags">
     <SkillTag name="React" />

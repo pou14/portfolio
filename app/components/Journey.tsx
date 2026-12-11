@@ -22,7 +22,7 @@ export default function Journey() {
     <article className="entry" data-journey-target="undergraduate" tabIndex={-1}>
     <div className="date">{"UNDERGRADUATE · MAY 2026"}
     </div>
-    <div className="journey-organization"><Image className="organization-logo tamu-logo" src="/organizations/tamu.png" alt="" width={64} height={64} /><div className="journey-organization-copy"><h3>{"B.S. Computer Science & Engineering"}</h3><p>{`Texas A&M University · Cybersecurity minor · Summa Cum Laude · GPA: ${academicRecord.undergraduateGpa} / 4.00`}</p></div></div>
+    <div className="journey-organization"><Image className="organization-logo tamu-logo" src="/organizations/tamu.png" alt="" width={64} height={64} /><div className="journey-organization-copy"><h3>{"B.S. in Computer Science"}</h3><p>{`Texas A&M University · Cybersecurity minor · Summa Cum Laude · GPA: ${academicRecord.undergraduateGpa} / 4.00`}</p></div></div>
     </article>
     </div>
     <div className="section-title" data-journey-section="experience">
@@ -55,15 +55,15 @@ export default function Journey() {
     </div>
     </div>
     <ul className="achievements">
-    <li>{"Architected an AI security hub MCP server integrating four or more enterprise security platforms for risk profiles through natural language queries."}
+    <li>{"Architected a Model Context Protocol (MCP) server for an AI security hub, integrating four or more platforms, including OneTrust, RiskRecon, Proofpoint, and Valimail, to provide risk profiles through natural language queries."}
     </li>
-    <li>{"Built concurrent security automation with custom caching and unit testing, achieving response times under one second and reducing manual dashboard search time by approximately 80%."}
+    <li>{"Built concurrent security automation with custom caching, automated setup, and unit tests, achieving response times under one second and reducing manual dashboard search time by approximately 80%."}
     </li>
-    <li>{"Developed an unsanctioned AI risk calculator for executive governance reviews."}
+    <li>{"Developed a risk calculator for unsanctioned AI use, combining Zscaler risk scores, business justifications, compliance policies, and operational factors for executive governance reviews."}
     </li>
-    <li>{"Built a vendor compliance review agent to evaluate SOC 2, ISO 27001 and penetration testing reports, accelerating reviews by approximately 70%."}
+    <li>{"Built a vendor compliance review agent with Google Gemini Gems to assess SOC 2, ISO 27001, and penetration testing reports against security policies, making reviews approximately 70% faster."}
     </li>
-    <li>{"Engineered an endpoint security agent to reconcile compliance data across 50,000+ assets."}
+    <li>{"Built an endpoint security agent using ServiceNow CMDB and Axonius data across more than 50,000 assets to detect asset drift, classify offline risk, and produce reconciled compliance reports."}
     </li>
     </ul>
     </article>
@@ -72,11 +72,11 @@ export default function Journey() {
     </div>
     <div className="journey-organization"><Image className="organization-logo formosa-logo" src="/organizations/formosa.png" alt="" width={64} height={64} /><div className="journey-organization-copy"><h3>{"System Software Security / Data Processing Intern"}</h3><p>{"Formosa Plastics Corporation · Point Comfort, TX"}</p></div></div>
     <ul className="achievements">
-    <li>{"Enhanced server infrastructure and firewall security for monitoring and resilience."}
+    <li>{"Improved server infrastructure and firewall security for incident prevention, monitoring, and resilience."}
     </li>
-    <li>{"Migrated 10,000+ datasets using SQL with encryption, access controls and integrity checks."}
+    <li>{"Migrated 10,000 or more datasets using SQL, encryption, access controls, and integrity checks."}
     </li>
-    <li>{"Automated scheduling with audit logging and secure coding practices."}
+    <li>{"Automated scheduling with audit logging and secure coding practices aligned with security frameworks."}
     </li>
     </ul>
     </article>
@@ -85,7 +85,7 @@ export default function Journey() {
     </div>
     <div className="journey-organization"><Image className="organization-logo tsa-logo" src="/organizations/tsa-shield.png" alt="" width={64} height={64} /><div className="journey-organization-copy"><h3>{"Tech & Event Coordinator"}</h3><p>{"Taiwanese Student Association · Texas A&M University"}</p></div></div>
     <ul className="achievements">
-    <li>{"Maintained and enhanced the association website, including event information, access control and secure database management."}
+    <li>{"Deployed and maintained the association website using HTML5 and JavaScript, including event information, access controls, and secure database management."}
     </li>
     </ul>
     </article>
@@ -134,7 +134,7 @@ export default function Journey() {
     </div>
     </article>
     <article className="entry">
-    <div className="date">{"FALL 2026 · GRADES PENDING ON TRANSCRIPT"}
+    <div className="date">{"FALL 2026"}
     </div>
     <h3 className="journey-entry-title"><FaNetworkWired aria-hidden="true" focusable="false" />{"Networks, information retrieval & security analytics"}
     </h3>
@@ -156,13 +156,13 @@ export default function Journey() {
     <article className="tile" data-journey-target="certification" tabIndex={-1}>
     <h3 className="journey-entry-title"><FaCertificate aria-hidden="true" focusable="false" />{"CompTIA Security+"}
     </h3>
-    <p>{"CompTIA Security+ (SY0-701) certification, covering security concepts, threats, architecture, operations, and risk management."}
+    <p>{"CompTIA Security+ certification (SY0-701), covering security concepts, threats, architecture, operations, and risk management."}
     </p>
     </article>
     <article className="tile" data-journey-target="showcase" tabIndex={-1}>
     <h3 className="journey-entry-title"><FaTrophy aria-hidden="true" focusable="false" />{"Engineering Project Showcase"}
     </h3>
-    <p>{"Earned first place among more than 15 computer science teams for AttackLabs, a browser-based ARM64 binary exploitation learning platform."}
+    <p>{"Earned first place among more than 15 computer science teams for AttackLabs, an ARM64 binary exploitation learning platform that runs in the browser."}
     </p>
     </article>
     <article className="tile">

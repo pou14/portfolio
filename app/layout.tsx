@@ -3,10 +3,10 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Poyi Ou | Systems, Security & Software",
-  description: "Poyi Ou's portfolio in cybersecurity, computer networking, systems, and software engineering.",
+  description: "Poyi Ou's projects and experience in cybersecurity, computer networking, systems, and software engineering.",
   openGraph: {
     title: "Poyi Ou | Systems, Security & Software",
-    description: "Projects and experience in cybersecurity, networking, systems, and software engineering.",
+    description: "Poyi Ou's projects and experience in cybersecurity, computer networking, systems, and software engineering.",
     type: "website",
     images: [{ url: "/branding/logo.png", width: 512, height: 512, alt: "Poyi Ou personal logo" }],
   },
