@@ -219,3 +219,29 @@ html:not(.portfolio-initialized)[data-initial-section="skills"] .nav [data-tab="
 @media (max-width: 700px) {
   .terminal .output { height: 350px; }
 }
+
+/* Project showcase */
+.work-intro{max-width:760px;margin-bottom:28px}
+.work-intro h2{font-size:clamp(32px,4.5vw,52px);margin:12px 0}
+.work-controls{border:1px solid var(--edge);border-radius:12px;padding:12px 18px;margin-bottom:22px;background:#111b15}
+.work-controls .searchline{margin:0}
+.work-controls .filters{margin-bottom:0}
+.work-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:16px}
+.work-card{padding:0;min-width:0;display:flex;flex-direction:column;overflow:hidden}
+.work-card-body{padding:20px;display:flex;flex-direction:column;flex:1;min-width:0}
+.work-feature{border-color:#466b50;background:linear-gradient(145deg,#1b3022,#141e19);border-top:2px solid #79b88a}
+.work-card-top{display:flex;align-items:center;gap:10px;margin-bottom:14px;min-height:38px}
+.work-icon{display:grid;place-items:center;width:38px;height:38px;flex:0 0 38px;border:1px solid #385742;border-radius:10px;background:#22372a;color:var(--accent);font-size:18px}
+.work-card-top .category{font-size:10px;line-height:1.4;margin:0}
+.work-star{margin-left:auto;color:var(--accent);font-size:14px}
+.work-card h3{font-size:20px;line-height:1.25;margin:0 0 8px}
+.work-card .work-card-body>p{font-size:14px;line-height:1.65;margin:0 0 14px}
+.work-card .tags{margin:0 0 16px;gap:5px}
+.work-card details{margin-top:auto;padding-top:12px}
+.work-card summary{font-size:13px;padding:4px 0;cursor:pointer}
+.work-detail{display:grid;grid-template-columns:85px minmax(0,1fr);gap:8px;margin:12px 0}
+.work-detail h4{font:600 11px var(--mono);color:var(--accent);margin:2px 0 0;overflow-wrap:anywhere}
+.work-card .work-detail p{font-size:13px;line-height:1.5;margin:0}
+.work-card details>a{display:inline-block;font-size:13px;margin-top:6px}
+@media(max-width:950px){.work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.work-grid{grid-template-columns:1fr}.work-card-body{padding:16px}.work-controls{padding:12px}.work-controls .searchline input{flex-basis:100%}}

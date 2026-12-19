@@ -13,7 +13,7 @@ export default function Toolkit() {
     </p>
     </div>
     <div className="toolkit-summary">
-    <strong>{"39"}
+    <strong>{"43"}
     </strong>
     <small>{"TOOLS & TECHNOLOGIES"}
     </small>
@@ -179,7 +179,7 @@ export default function Toolkit() {
     </svg>
     </div>
     <div className="skill-index">
-    <span>{"06 SKILLS"}
+    <span>{"10 SKILLS"}
     </span>
     </div>
     </header>
@@ -194,6 +194,10 @@ export default function Toolkit() {
     <SkillTag name="Spring Boot" />
     <SkillTag name="REST" />
     <SkillTag name="PostgreSQL" />
+    <SkillTag name="Cloudflare Workers" />
+    <SkillTag name="SQLite" />
+    <SkillTag name="OAuth" />
+    <SkillTag name="MapLibre" />
     </div>
     </article>
     </div>
