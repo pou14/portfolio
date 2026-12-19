@@ -11,20 +11,19 @@ const projects = [
       "Binary exploitation",
       "CTF"
     ],
-    "notes": "Developed challenges covering buffer overflows, stack canaries, return oriented programming, and reverse shells. Built secure challenge environments and backend infrastructure with authentication and access controls. The project earned first place among more than 15 CS teams and the NobleReach Award.",
     "featured": true,
     "sections": [
       [
-        "Implementation",
-        "ARM64 capture the flag challenges cover buffer overflows, stack canaries and return oriented programming."
+        "Challenges",
+        "Buffer overflows, stack canaries and return oriented programming."
       ],
       [
         "Security",
-        "Secure challenge environments, authentication and access controls support browser based learning."
+        "Isolated challenge environments and access controls."
       ],
       [
-        "Recognition",
-        "First place among more than 15 CS teams at the Engineering Project Showcase and recipient of the NobleReach Award."
+        "Awards",
+        "First place at the Engineering Project Showcase and NobleReach Award."
       ]
     ]
   },
@@ -42,20 +41,23 @@ const projects = [
       "OAuth",
       "MapLibre"
     ],
-    "notes": "Built a bilingual application with private travel records, customizable dashboards, friends statistics and 26 achievements across 130 levels.",
     "featured": true,
     "sections": [
       [
         "Architecture",
-        "React and TypeScript connect to a Cloudflare Worker REST API backed by D1 SQLite. Two aviation data providers are selected according to flight date."
+        "React, Cloudflare Workers and D1 with two flight data providers."
       ],
       [
-        "Security",
-        "Google OAuth with PKCE, state and nonce checks, invitation controls and owner scoped records protect private diaries."
+        "Privacy",
+        "Google OAuth, invitations and private flight records."
+      ],
+      [
+        "Features",
+        "Interactive maps, delay analytics, 130 achievement levels and annual reports."
       ],
       [
         "Reliability",
-        "Atomic quota reservations, caching, request deduplication, emergency provider controls and guarded database updates manage resource usage. Unit, integration and browser tests cover application workflows."
+        "Atomic quota tracking, caching and request deduplication."
       ]
     ]
   },
@@ -69,21 +71,20 @@ const projects = [
       "Flask",
       "PostgreSQL"
     ],
-    "notes": "Combines preference scoring with user and item collaborative filtering. Uses BM25 search and supports similar game discovery and group recommendations. Built with Next.js, Flask, and PostgreSQL.",
     "link": "https://gamebox-frontend.onrender.com/",
     "featured": true,
     "sections": [
       [
-        "Architecture",
-        "Next.js, Flask and Supabase PostgreSQL integrate IGDB metadata, personal libraries and ratings."
+        "Recommendations",
+        "Hybrid preference, user and item collaborative filtering."
       ],
       [
-        "Recommendation",
-        "Hybrid preference scoring and user and item collaborative filtering support personal recommendations. BM25 search and metadata overlap support discovery."
+        "Search",
+        "BM25 ranking and metadata similarity."
       ],
       [
         "Group discovery",
-        "Group recommendations combine individual scores using average and least misery aggregation, with platform and multiplayer constraints."
+        "Average and least misery aggregation."
       ]
     ]
   },
@@ -97,12 +98,15 @@ const projects = [
       "Winsock",
       "ICMP"
     ],
-    "notes": "Implemented TTL probes, reverse DNS lookups, RTT measurement, and adaptive retransmission in C++ using Winsock.",
     "featured": false,
     "sections": [
       [
-        "Technical details",
-        "Implemented TTL probes, reverse DNS lookups, RTT measurement, and adaptive retransmission in C++ using Winsock."
+        "Implementation",
+        "Concurrent ICMP probes, reverse DNS and RTT measurement."
+      ],
+      [
+        "Reliability",
+        "Adaptive retransmission using Winsock."
       ]
     ]
   },
@@ -115,12 +119,19 @@ const projects = [
       "Ghidra",
       "Reverse engineering"
     ],
-    "notes": "Used Ghidra, Wireshark, and ProcMon to examine the attack chain, obfuscation, and persistence. Classified the malware as a remote access Trojan and proposed remediation, including indicator extraction, registry cleanup, and network blocking.",
     "featured": false,
     "sections": [
       [
-        "Technical details",
-        "Used Ghidra, Wireshark, and ProcMon to examine the attack chain, obfuscation, and persistence. Classified the malware as a remote access Trojan and proposed remediation, including indicator extraction, registry cleanup, and network blocking."
+        "Analysis",
+        "Ghidra, Wireshark and ProcMon."
+      ],
+      [
+        "Findings",
+        "Remote access Trojan, obfuscation and persistence."
+      ],
+      [
+        "Remediation",
+        "Indicator extraction, registry cleanup and network blocking."
       ]
     ]
   },
@@ -134,12 +145,19 @@ const projects = [
       "RBAC",
       "MySQL"
     ],
-    "notes": "Built a Java and Python REST backend with MySQL, password hashing, and session management. Added order processing, book management, email notifications, and input validation to help prevent SQL injection.",
     "featured": false,
     "sections": [
       [
-        "Technical details",
-        "Built a Java and Python REST backend with MySQL, password hashing, and session management. Added order processing, book management, email notifications, and input validation to help prevent SQL injection."
+        "Backend",
+        "Java, Python REST and MySQL."
+      ],
+      [
+        "Security",
+        "Password hashing, sessions, RBAC and input validation."
+      ],
+      [
+        "Features",
+        "Orders, inventory and email notifications."
       ]
     ]
   },
@@ -152,12 +170,15 @@ const projects = [
       "NIST 800-53",
       "Risk analysis"
     ],
-    "notes": "Led a team assessment of operational, financial, supply chain, and compliance impacts. Developed a risk register and presented recommendations.",
     "featured": false,
     "sections": [
       [
-        "Technical details",
-        "Led a team assessment of operational, financial, supply chain, and compliance impacts. Developed a risk register and presented recommendations."
+        "Frameworks",
+        "NIST and FedRAMP."
+      ],
+      [
+        "Deliverables",
+        "Risk register, impact assessment and mitigation recommendations."
       ]
     ]
   },
@@ -171,12 +192,15 @@ const projects = [
       "Linux",
       "System calls"
     ],
-    "notes": "Implemented pipelines, process control, and job management using system calls.",
     "featured": false,
     "sections": [
       [
-        "Technical details",
-        "Implemented pipelines, process control, and job management using system calls."
+        "Implementation",
+        "Unix system calls, pipelines and process control."
+      ],
+      [
+        "Features",
+        "Job management and command execution."
       ]
     ]
   },
@@ -190,12 +214,15 @@ const projects = [
       "RAG",
       "APIs"
     ],
-    "notes": "Built the assistant with Python, machine learning, retrieval augmented generation, and external APIs. Integrated datasets and automated CI/CD pipelines.",
     "featured": false,
     "sections": [
       [
-        "Technical details",
-        "Built the assistant with Python, machine learning, retrieval augmented generation, and external APIs. Integrated datasets and automated CI/CD pipelines."
+        "Architecture",
+        "Python, retrieval augmented generation and external APIs."
+      ],
+      [
+        "Automation",
+        "Dataset integration and CI/CD pipelines."
       ]
     ]
   },
@@ -208,12 +235,19 @@ const projects = [
       "Java",
       "PostgreSQL"
     ],
-    "notes": "Built order processing, employee management, and reporting with Java and PostgreSQL. Designed online ordering and self service kiosk interfaces using TypeScript.",
     "featured": false,
     "sections": [
       [
-        "Technical details",
-        "Built order processing, employee management, and reporting with Java and PostgreSQL. Designed online ordering and self service kiosk interfaces using TypeScript."
+        "Backend",
+        "Java and PostgreSQL."
+      ],
+      [
+        "Features",
+        "Orders, employee management and reporting."
+      ],
+      [
+        "Interfaces",
+        "TypeScript online ordering and self service kiosks."
       ]
     ]
   }
@@ -243,16 +277,14 @@ export default function Work() {
         {projects.map((project,index)=>{
           const Icon=project.name==="AttackLabs"?FaShieldAlt:project.name==="Delay Queen"?FaPlane:project.name==="GameBox"?FaGamepad:project.category.includes("security")?FaShieldAlt:project.category==="network"?FaNetworkWired:FaCode;
           return <article key={project.name} className={"project work-card"+(project.featured?" work-feature":"")+(index===0?" work-lead":"")} data-category={project.category+(project.featured?" featured":"")} data-name={project.name} data-order={index}>
-            {project.featured&&<div className="work-visual" aria-hidden="true"><span>PROJECT / {String(index+1).padStart(2,"0")}</span><Icon/><span>{project.label}</span></div>}
             <div className="work-card-body">
-              <div className="category">{project.label}</div>
+              <div className="work-card-top"><span className="work-icon"><Icon aria-hidden="true"/></span><div className="category">{project.label}</div>{project.featured&&<span className="work-star" title="Featured project" aria-label="Featured project">★</span>}</div>
               <h3>{project.name}</h3>
               <p>{project.description}</p>
               <div className="tags">{project.tags.map(tag=><span key={tag}>{tag}</span>)}</div>
-              {"link" in project&&project.link&&<a href={project.link} rel="noopener noreferrer" target="_blank">Live site ↗</a>}
               <details><summary>{project.featured?"Explore case study":"Technical details"}</summary>
-                {project.featured&&<p>{project.notes}</p>}
                 {project.sections.map(([heading,body])=><section className="work-detail" key={heading}><h4>{heading}</h4><p>{body}</p></section>)}
+                {"link" in project&&project.link&&<a href={project.link} rel="noopener noreferrer" target="_blank">Live site ↗</a>}
               </details>
             </div>
           </article>;
