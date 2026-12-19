@@ -150,13 +150,13 @@ export default function Overview() {
     </button>
     </article>
     <article className="feature">
-    <span className="num">{"03 / NETWORKS"}
+    <span className="num">{"03 / FULL STACK"}
     </span>
-    <h3>{"Concurrent Traceroute"}
+    <h3>{"Delay Queen"}
     </h3>
-    <p>{"A C++ tool for tracing network paths with concurrent probes."}
+    <p>{"A private flight diary with interactive maps, delay analytics and annual reports."}
     </p>
-    <button data-project="Concurrent Traceroute">{"Explore project ↗"}
+    <button data-project="Delay Queen">{"Explore project ↗"}
     </button>
     </article>
     </div>
